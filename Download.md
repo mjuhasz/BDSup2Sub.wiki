@@ -1,4 +1,4 @@
-# Latest binary distribution is 4.0.1
+### Latest binary distribution is 4.0.1
 
 Please download it from the GitHub [Download section](https://github.com/mjuhasz/BDSup2Sub/downloads) or [click here.](https://github.com/downloads/mjuhasz/BDSup2Sub/BDSup2Sub.jar)
 
