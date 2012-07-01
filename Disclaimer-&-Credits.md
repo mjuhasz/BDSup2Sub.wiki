@@ -1,4 +1,4 @@
-###Disclaimer
+##Disclaimer
 
 BDSup2Sub is provided "as is" without warranty of any kind. Use it at your own risk. 
 
@@ -10,7 +10,7 @@ As of version 4.0.0, BDSup2Sub is also "free software", as all parts of the sour
 
 If you wish to use the JAR as a library for converting subtitles, you're invited to as long as you honor the terms defined above. JavaDocs are included for all interesting public interfaces, so you just need to integrate the JAR in your project. For an example how to interface the core objects contact the author. 
 
-###Credits
+##Credits
 
 ######The original author, Volker Oth wrote:
 
