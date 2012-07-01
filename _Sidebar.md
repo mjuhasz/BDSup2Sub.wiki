@@ -12,3 +12,4 @@
 
 ###User Guide
 * [[Main Window]]
+* [[Color Palettes]]
