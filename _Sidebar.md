@@ -2,3 +2,4 @@
 * [[Home]]
 * [[News]]
 * [[Download]]
+* [[Change Log]]
