@@ -46,3 +46,12 @@ BDSup2Sub supports input checking while typing in all text input fields (includi
 * If the background of a text field is white, the current value is ok and/or has already been applied.
 * If the background becomes yellow, the currently entered value is valid, but a modified value will be used. E.g. a valid time value will be changed due to frame rate synchronization. To see the value that will be actually used, simply press return.
 * If the background becomes red, the current value is invalid and will be replaced by a fitting value (if possible) or the the previous value of the input field. To see the value that will be actually used, simply press return.
+
+## Using Keyboard shortcuts (Hotkeys/Mnemonics)
+
+There are keyboard shortcuts for most menu items, buttons and checkboxes. Note that the support for these hotkeys depends on your Operating System and its user interface settings. E.g. on Windows, the hotkeys are displayed only if you press the "Alt" key by default. There's a global setting to hide the hotkeys under "Display Properties/Appearance/Effects" which defined whether the hotkeys are displayed or hidden by default in all applications. Some programs as Firefox seem to ignore this setting, the Java Runtime Environment (and thus BDSup2Sub) doesn't.
+Exception for the rule: until I come up with a more convenient solution, Alt+Left Cursor and Alt+Right cursor move to previous or next subtitle in the edit and move dialogs (without saving). On Linux and Mac OS, the accelerator key may differ or the hotkeys may not work at all. Sorry, I can't test this.
+
+## Zooming in and out
+
+In case you didn't notice: by clicking left/right in the source and target panels, you can zoom in and out to view details of the current sub picture. This is especially useful for finding the correct alpha/luminance thresholds in SUB/IDX (or SUP/IFO) mode.
