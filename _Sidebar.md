@@ -3,3 +3,4 @@
 * [[News]]
 * [[Download]]
 * [[Change Log]]
+* [[Feedback]]
