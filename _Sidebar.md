@@ -7,6 +7,6 @@
 * [[Change Log]]
 * [[Screenshots]]
 * [[Feedback]]
-* [[Credits]]
+* [[Disclaimer & Credits]]
 
 ###User Guide
