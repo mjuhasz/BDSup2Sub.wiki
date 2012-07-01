@@ -1,4 +1,4 @@
 ## General
 * [[Home]]
 
-'[[_TOC_]]
+[[_TOC_]]
