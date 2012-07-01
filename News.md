@@ -1,4 +1,4 @@
-## Version 4.0.1
+### Version 4.0.1
 Friday, February 24, 2012
 
 BDSup2Sub 4.0.1 has been released. This is a bugfix release.
