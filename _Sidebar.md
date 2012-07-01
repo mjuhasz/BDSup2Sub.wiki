@@ -3,6 +3,9 @@
 
 <table>
     <tr>
-        <td>Foo</td>
+        <td>General</td>
+    </tr>
+    <tr>
+        <td>[[Home]]</td>
     </tr>
 </table>
