@@ -34,4 +34,4 @@ BDSup2Sub is a tool initially created to convert captions demuxed from a Blu-Ray
 BDSup2Sub only supports image based subtitle streams. It doesn't (and probably won't ever) support  text based formats as SRT or SSA. Note that to convert image based subtitles to text based subtitles would need an OCR (Optical Character Recognition) approach which is beyond the idea of converting between image based formats. There are other tools like SubRip and SupRip to convert image based subtitles to SRT. While importing HD-DVD SUPs is supported, BDSup2Sub can't export this format currently - and with the commercial death of HD-DVD I think adding this feature would be a waste of time. 
 
 ## Author
-Originally created by Volker Oth (2009); currently maintained and developed by Miklos Juhasz (2011-)
+Originally created by Volker Oth (2009); currently maintained and developed by Miklos Juhasz
