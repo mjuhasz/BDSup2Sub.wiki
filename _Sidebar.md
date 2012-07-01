@@ -3,7 +3,7 @@
 
 <table>
     <tr>
-        <td>General</td>
+        <td bgcolor=#FAFAFA>**General**</td>
     </tr>
     <tr>
         <td>[[Home]]</td>
