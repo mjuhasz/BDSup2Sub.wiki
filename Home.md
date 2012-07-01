@@ -35,9 +35,3 @@ BDSup2Sub only supports image based subtitle streams. It doesn't (and probably w
 
 ## Author
 Originally created by 0xdeadbeef (2009); currently maintained by Miklos Juhasz (2011-)
-
-## Forum
-[Official thread on Doom9.org](http://forum.doom9.org/showthread.php?t=145277)
-
-## Feedback
-You can post comments and bug reports to the above thread. Feedback is welcome - especially from the authors of SubRip, SupRip, SubtitleCreator or TsMuxer to discuss compatibility issues. To report problems with a subtitle stream, please either post the stream (if it is compliant with the forum rules) or upload it to a "one click hoster" and send me a PM with the link. And don't forget a detailed error description. Make sure you contact the current maintainer mjuhasz and not the original author 0xdeadbeef.
