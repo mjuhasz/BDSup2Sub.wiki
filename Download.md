@@ -1,4 +1,4 @@
-### Latest binary distribution is 4.0.1
+## Latest binary distribution is 4.0.1
 
 Please download it from the GitHub [Download section](https://github.com/mjuhasz/BDSup2Sub/downloads) or [click here.](https://github.com/downloads/mjuhasz/BDSup2Sub/BDSup2Sub.jar)
 
@@ -13,7 +13,7 @@ You can find the latest on the [Oracle website](http://www.oracle.com/technetwor
 Please note that BDSup2Sub is developed and tested with the official Oracle JRE version 6. Using OpenJDK or Java Runtime Environment version 7 should be possible but has not been extensively tested.
 
 
-### Source Code
+## Source Code
 
 As of version 4.0.0, BDSup2Sub became an Open Source project. All files that are my own creation are released under the Apache License 2.0. In a nutshell that means you can use them and modify them even for closed source or commercial projects, as long as you leave some copyright info in and give appropriate credit. See the linked Apache License for details.    
 Note that there are also some sources included which are based on the work of other people and thus have partly different license models:
