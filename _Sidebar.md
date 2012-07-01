@@ -1,6 +1,6 @@
-**General**  
+## General
 
 ***
 
-*[[Home]]
+* [[Home]]
 
