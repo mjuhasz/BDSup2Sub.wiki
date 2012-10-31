@@ -12,4 +12,5 @@
 
 ###User Guide
 * [[Main Window]]
+* [[Export Dialog]]
 * [[Color Palettes]]
