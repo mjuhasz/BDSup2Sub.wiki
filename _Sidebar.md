@@ -17,3 +17,4 @@
 * [[Move&#47;Crop Dialog]]
 * [[Export Dialog]]
 * [[Color Palettes]]
+* [[Supported Formats]]
