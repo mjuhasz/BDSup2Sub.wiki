@@ -4,7 +4,7 @@
 * [[Home]]
 * [[News]]
 * [[Download]]
-* [[Change Log]]
+* [[Changelog]]
 * [[Screenshots]]
 * [[Feedback]]
 * [[Known Issues]]
