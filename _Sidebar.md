@@ -12,5 +12,6 @@
 
 ###User Guide
 * [[Main Window]]
+* [[Conversion dialog]]
 * [[Export Dialog]]
 * [[Color Palettes]]
