@@ -23,7 +23,7 @@ Command line options: 720p and 720
 * HD 1440: 1440x1080    
 Command line option: 1440x1080
 * FULL HD: 1920x1080    
-Command line options: 1080p and 1080
+Command line options: 1080p, 1080
 
 ## Forced subtitles
 
