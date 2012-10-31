@@ -14,5 +14,6 @@
 * [[Main Window]]
 * [[Conversion dialog]]
 * [[Edit Dialog]]
+* [[Move Crop Dialog]]
 * [[Export Dialog]]
 * [[Color Palettes]]
