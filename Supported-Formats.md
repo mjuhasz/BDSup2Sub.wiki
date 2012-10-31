@@ -52,74 +52,74 @@ There are several keywords in the IDX file that some tools may use and other don
     <th>remark</th>
   </tr>
   <tr>
-    <td>size</td>
+    <td><b>size</b></td>
     <td>size: 720x576</td>
-    <td>screen size: Mandatory.</td>
+    <td>screen size: <b>Mandatory.</b></td>
   </tr>
   <tr>
-    <td>org</td>
+    <td><b>org</b></td>
     <td>org: 10, 10</td>
-    <td>origin: x,y position of upper left corner in pixels. Optional.</td>
+    <td>origin: x,y position of upper left corner in pixels. <b>Optional.</b></td>
   </tr>
   <tr>
-    <td>scale</td>
+    <td><b>scale</b></td>
     <td>scale: 104%, 164%</td>
-    <td>scaling factors for image: Ignored<br/>(use conversion dialog settings or CLI options instead)</td>
+    <td>scaling factors for image: <b>Ignored</b><br/>(use conversion dialog settings or CLI options instead)</td>
   </tr>
   <tr>
-    <td>alpha</td>
+    <td><b>alpha</b></td>
     <td>alpha: 0%</td>
-    <td>global alpha blending factor: Ignored.</td>
+    <td>global alpha blending factor: <b>Ignored.</b></td>
   </tr>
   <tr>
-    <td>smooth</td>
+    <td><b>smooth</b></td>
     <td>smooth: OFF</td>
-    <td>apply smoothing algorithm: Ignored.</td>
+    <td>apply smoothing algorithm: <b>Ignored.</b></td>
   </tr>
   <tr>
-    <td>fadein/out</td>
+    <td><b>fadein/out</b></td>
     <td>fadein/out: 50, 50</td>
-    <td>create fade in/out (times in ms): Ignored.</td>
+    <td>create fade in/out (times in ms): <b>Ignored.</b></td>
   </tr>
   <tr>
-    <td>align</td>
+    <td><b>align</b></td>
     <td>align: OFF at LEFT TOP</td>
-    <td>force caption placement: Ignored.</td>
+    <td>force caption placement: <b>Ignored.</b></td>
   </tr>
   <tr>
-    <td>time offset</td>
+    <td><b>time offset</b></td>
     <td>time offset: 0</td>
-    <td>Global delay in in ms or hh:mm:ss:ms: Optional.</td>
+    <td>Global delay in in ms or hh:mm:ss:ms: <b>Optional.</b></td>
   </tr>
   <tr>
-    <td>forced subs</td>
+    <td><b>forced subs</b></td>
     <td>forced subs: OFF</td>
-    <td>Show only forced captions: Ignored.<br/>(use export dialog setting or CLI options instead)</td>
+    <td>Show only forced captions: <b>Ignored.</b><br/>(use export dialog setting or CLI options instead)</td>
   </tr>
   <tr>
-    <td>palette</td>
+    <td><b>palette</b></td>
     <td>palette: 000000, 141207, [...], bdab4f</td>
-    <td>16 color DVD subtitle palette: Mandatory.</td>
+    <td>16 color DVD subtitle palette: <b>Mandatory.</b></td>
   </tr>
   <tr>
-    <td>custom colors</td>
+    <td><b>custom colors</b></td>
     <td>custom colors: OFF, tridx: 1111, colors: 000000, [...], bdab4f</td>
-    <td>Global palette/alpha setting: Ignored.</td>
+    <td>Global palette/alpha setting: <b>Ignored.</b></td>
   </tr>
   <tr>
-    <td>langidx</td>
+    <td><b>langidx</b></td>
     <td>langidx: 7</td>
-    <td>Active language index: Mandatory.</td>
+    <td>Active language index: <b>Mandatory.</b></td>
   </tr>
   <tr>
-    <td>id, index</td>
+    <td><b>id, index</b></td>
     <td>id: en, index: 7</td>
-    <td>Language ID and caption index: Mandatory.<br/>(at least one index in the file must fit langidx)</td>
+    <td>Language ID and caption index: <b>Mandatory.</b><br/>(at least one index in the file must fit langidx)</td>
   </tr>
   <tr>
-    <td>timestamp, filepos</td>
+    <td><b>timestamp, filepos</b></td>
     <td>timestamp: 00:01:47:520, filepos: 000000000</td>
-    <td>Timestamp and file offset of one caption: mandatory</td>
+    <td>Timestamp and file offset of one caption: <b>Mandatory</b></td>
   </tr>
 </table>
 
