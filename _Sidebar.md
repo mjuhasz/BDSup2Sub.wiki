@@ -18,3 +18,5 @@
 * [[Export Dialog]]
 * [[Color Palettes]]
 * [[Supported Formats]]
+* [[Other Concepts and Features]]
+* [[Command-line Interface]]
