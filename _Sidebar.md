@@ -12,7 +12,7 @@
 
 ###User Guide
 * [[Main Window]]
-* [[Conversion dialog]]
+* [[Conversion Dialog]]
 * [[Edit Dialog]]
 * [[Move&#47;Crop Dialog]]
 * [[Export Dialog]]
