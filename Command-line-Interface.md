@@ -18,7 +18,8 @@ If there is a source file name \<input\> and a target file name \<output\>, the 
 Any of the following options may passed:
 
 	 -h,--help                       Show usage information and exit.
-	 -L,--load-settings              Load settings stored in configuration file.
+	 -L,--load-settings              Load settings stored in configuration file
+	                                 even if running in command-line mode.
 	 -r,--resolution <resolution>    Set resolution to: keep, ntsc=480, pal=576,
 		                             720p=720, 1080p=1080, 1440x1080
 		                             Default: keep
