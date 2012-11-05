@@ -20,3 +20,4 @@
 * [[Supported Formats]]
 * [[Other Concepts and Features]]
 * [[Command-line Interface]]
+* [[Application Hints]]
