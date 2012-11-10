@@ -13,7 +13,7 @@ If there is only the input file name \<input\> given, the GUI is started and the
 Syntax3:
 `java -jar BDSup2Sub [options] -o <output> <input>`
 
-If there is a source file name \<input\> and a target file name \<output\>, the GUI is not started, but BDSup2Sub behaves like a command line application. Note that it's mandatory that the target file name has an extension, which might be either ".sup", ".ifo", ".idx" or ".sub". If the extension of the output file name is ".idx" or ".sub", the output format will be SUB/IDX. If the extension of the output file name is ".sup", the output format will be BD-SUP. If the extension is ":ifo", the output format is SUP/IFO.
+If there is a source file name \<input\> and a target file name \<output\>, the GUI is not started, but BDSup2Sub behaves like a command line application. Note that it's mandatory that the target file name has an extension, which might be either ".sup", ".ifo", ".idx" or ".sub". If the extension of the output file name is ".idx" or ".sub", the output format will be SUB/IDX. If the extension of the output file name is ".sup", the output format will be BD-SUP. If the extension is ".ifo", the output format is SUP/IFO.
 
 Any of the following options may passed:
 
