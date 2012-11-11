@@ -1,4 +1,4 @@
-## Latest binary distribution is 4.0.1
+## Latest binary distribution is 5.0.0
 
 Please download it from the GitHub [Download section](https://github.com/mjuhasz/BDSup2Sub/downloads) or [click here.](https://github.com/downloads/mjuhasz/BDSup2Sub/BDSup2Sub.jar)
 
@@ -6,11 +6,11 @@ Source code can be checked out from [GitHub](https://github.com/mjuhasz/BDSup2Su
 
 ### Additional requirements
 
-Java Runtime Environment 6 is needed to run BDSup2Sub.
+Java Runtime Environment is needed to run BDSup2Sub.
 
 You can find the latest on the [Oracle website](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-Please note that BDSup2Sub is developed and tested with the official Oracle JRE version 6. Using OpenJDK or Java Runtime Environment version 7 should be possible but has not been extensively tested.
+Please note that BDSup2Sub is developed and tested with the official Oracle JRE version 7. Using OpenJDK 7 or Oracle JRE 6 should be possible but has not been extensively tested. OpenJDK 6 is not supported.
 
 
 ## Source Code

@@ -1,3 +1,17 @@
+##v5.0.0 *(11 November 2012)*
+* Added: new command-line interface
+* Added: support for Ubuntu 12.04 Ambiance theme
+* Added: JDK 1.7 support
+* Added: documentation updated and moved to GitHub Wiki
+* Changed: open a sup file as dvd sup if there is an ifo with the same name next to it
+* Changed: default language code is set to English
+* Fixed: incorrect timings with certain blu-ray subtitle files
+* Fixed: flashing/disappearing blu-ray subtitles with XBMC (mimic the eac3to behaviour)
+* Fixed: error when opening an idx/sub vobsub file with a subtitle stream id greater than 15
+* Fixed: the most recently opened file is not the first one in the Recent Files menu
+* Fixed: non-existing files in the Recent Files menu
+* Fixed: accessibility: default buttons are pre-focused and unique mnemonics are used to access functions on the UI with keyboard.
+
 ##v4.0.1 *(06 January 2012)*
 * Fixed: Flashing subtitles - if the end time of the current subtitle picture is beyond the start time of the next one the subtitle was set to zero length.
 * Fixed: Resolution incorrectly read from the dvd ifo file in cases other than 720x576/720x480 16:9.
