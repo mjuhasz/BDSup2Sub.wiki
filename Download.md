@@ -1,8 +1,17 @@
 ## Latest binary distribution is 5.0.0
 
-Please download it from the GitHub [Download section](https://github.com/mjuhasz/BDSup2Sub/downloads) or [click here.](https://github.com/downloads/mjuhasz/BDSup2Sub/BDSup2Sub.jar)
+Download link: [BDSup2Sub v5.0.0](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub.jar)
 
 Source code can be checked out from [GitHub](https://github.com/mjuhasz/BDSup2Sub) or downloaded as a [zip](https://github.com/mjuhasz/BDSup2Sub/zipball/master) or [tar.gz](https://github.com/mjuhasz/BDSup2Sub/tarball/master) archive.
+
+### Other downloadables
+
+[Latest snapshot version for testers](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub-5.1-SNAPSHOT.jar)
+
+[BDSup2Sub v4.0.1](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub-4.0.1.jar)
+
+[BDSup2Sub v4.0.1-wdtv](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub-wdtv.jar) (for WDTV Live media player owners)
+
 
 ### Additional requirements
 
