@@ -1,6 +1,9 @@
 ## Latest binary distribution is 5.1.0
 
 Download links:
+
+* Platform independent runnable jar file:
+
 [BDSup2Sub v5.1.0 (generic)](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub.jar)
 
 * If you are running Ubuntu 12.04 or later use the *.deb installer. You still have access to the command line interface by using the 'bdsup2sub' command. The installer may also work on other Debian based distributions as long as they provide the openjdk-7-jre which is the only dependency of this package.
