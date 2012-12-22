@@ -1,5 +1,5 @@
 ##v5.1.0 (22 December 2012)
-* Added: *.deb installer for Ubuntu Linux.
+* Added: *.deb installer for Ubuntu Linux
 * Added: Application Bundle for Mac OSX
 * Added: keyboard accelerators for some common actions
 * Changed: config file locations follows the XDG Base Directory Specification on Linux and it is stored in a more appropriate location on Mac OSX and Windows
