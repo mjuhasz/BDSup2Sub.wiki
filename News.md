@@ -1,7 +1,7 @@
 ## Version 5.1.0
 Saturday, December 22, 2012
 
-BDSup2Sub 5.1.0 has been released.
+BDSup2Sub 5.1.0 has been released. This release brings easier installation for Linux and Mac OS X users and also better integration into the operating system.
 
 * Added: deb installer package for Ubuntu Linux
 * Added: Application Bundle for Mac OSX
