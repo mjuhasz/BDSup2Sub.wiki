@@ -1,3 +1,19 @@
+##v5.1.0 (22 December 2012)
+* Added: *.deb installer for Ubuntu Linux.
+* Added: *.dmg installer for Mac OSX
+* Added: keyboard accelerators for some common actions
+* Changed: config file locations follows the XDG Base Directory Specification on Linux and it is stored in a more appropriate location on Mac OSX and Windows
+* Changed: do not show mnemonics on Mac OSX since they violate the principles of OS X Human Interface Guidelines
+* Fixed: file dialog position when opened from the export dialog
+* Fixed: application name incorrect on Mac OSX
+* Fixed: Help menu is missing on Mac OSX
+* Fixed: About and Quit menu is present in the Application menu and as a separate item on Mac OSX
+* Fixed: the filename sometimes defaults to "null" in the file load dialog
+* Fixed: non-existing default filename is shown sometimes in the file load dialog
+* Fixed: Forced Flag setting in the Conversion Settings not working
+* Fixed: error message when there is nothing to be exported (all subpictures are excluded or forced only export is active without any forced subpicture in the stream)
+* Fixed: XML/PNG export referenced image files if they were excluded
+
 ##v5.0.0 *(11 November 2012)*
 * Added: new command-line interface
 * Added: support for Ubuntu 12.04 Ambiance theme

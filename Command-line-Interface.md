@@ -1,5 +1,7 @@
 While BDSup2Sub has a graphical interface, it can be used from the command line as well. Note that to start the GUI without an open console, use "javaw" instead under Windows.
 
+In case BDSup2Sub is installed from the *.deb package use the 'bdsup2sub' command instead of 'java -jar BDSup2Sub.jar'.
+
 Syntax1:
 `java -jar BDSup2Sub.jar [options]`
 

@@ -1,6 +1,6 @@
 ## Increasing the RAM size
 
-Java application only get a maximum of 64MB of RAM per default. This can lead to memory problems when loading SUPs with thousands of warnings or if importing XML/PNG with very large images. The java runtime supports command line switches to increase the RAM size though:
+You can run into memory problems when loading SUPs with thousands of warnings or if importing XML/PNG with very large images. The java runtime supports command line switches to increase the RAM size though:
 
 `java -Xmx256m -jar BDSUp2Sub.jar`
 
@@ -36,7 +36,8 @@ You can use the same approach of course to open VobSubs. Just replace "sup" with
 
 ## Desktop Integration (Icons)
 
-While BDSup2Sub has an application icon, unfortunately, the default coffee cup of the Java Virtual Machine is used if you created yourself a desktop icon to start BDSup2Sub. This is because a JAR is always opened with the installed JVM and so you get the icon of the JVM, not the one of the application inside the JAR. Still it's possible to change the icon manually. For your convenience, not only the PNG picture (icon_32.png) used by the application is included in the JAR, but also an ICO file for Windows and an ICNS file for MacOS X. To extract these icons, simply rename the JAR to ZIP and extract the files.
+If you install BDSup2Sub from the *.deb package on Linux or from the *.dmg on Mac OSX then the desktop integration is taken care of.
+If you're running the application from the *.jar file directly then you have to create a desktop or launcher icon to start BDSup2Sub. While BDSup2Sub has an application icon, unfortunately, the default coffee cup of the Java Virtual Machine is used in this case. This is because a JAR is always opened with the installed JVM so you get the icon of the JVM, not the one of the application inside the JAR. Still it's possible to change the icon manually. For your convenience the PNG pictures used by the application, an ICO file for Windows and an ICNS file for MacOS X are also provided. To download these icons [from this url](https://github.com/mjuhasz/BDSup2Sub/tree/master/src/main/resources/icons)
 
 ## Drag'n'Drop
 
@@ -45,7 +46,12 @@ Note: as explained in the SUP/IFO section, Drag'n'Drop of a DVD-SUP will lead to
 
 ### The INI file (persistence)
 
-BDSup2Sub stores some settings in an INI file that is located in the same folder as the JAR. You should usually not need to edit or delete the INI file. Yet both is possible. If the INI file (or entries within it) is missing, BDSup2Sub will use some default settings.
+BDSup2Sub stores some settings in an INI file. This bdsup2sub.ini file is
+* on Mac OSX in the user's home folder in Library/Application Support/bdsup2sub
+* on Linux in the user's home folder in $XDG_CONFIG_HOME/bdsup2sub (usually .config/bdsup2sub)
+* on Windows in the user's home folder in bdsup2sub/
+
+ You should usually not need to edit or delete this file yet both is possible. If the INI file (or entries within it) is missing, BDSup2Sub will use some default settings.
 
 	#BDSup2Sub 5.0 settings - don't modify manually
 	#Wed Oct 31 21:55:08 CET 2012
