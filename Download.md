@@ -1,7 +1,5 @@
 ## Latest binary distribution is 5.1.0
 
-Download links:
-
 * Platform independent runnable jar file:
 
 [BDSup2Sub v5.1.0 (generic)](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub.jar)
