@@ -28,7 +28,7 @@ Source code can be checked out from [GitHub](https://github.com/mjuhasz/BDSup2Su
 
 ### Additional requirements
 
-Java Runtime Environment is needed to run BDSup2Sub.
+Java Runtime Environment is needed to run BDSup2Sub. If you install the deb package on Linux then it automatically pulls in OpenJDK 7 as a dependency. For the other means of installation however you have to make sure that the Java Runtime Environment is available on your system.
 
 You can find the latest on the [Oracle website](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
