@@ -2,7 +2,7 @@
 * Added: *.deb installer for Ubuntu Linux
 * Added: Application Bundle for Mac OSX
 * Added: keyboard accelerators for some common actions
-* Changed: config file locations follows the XDG Base Directory Specification on Linux and it is stored in a more appropriate location on Mac OSX and Windows
+* Changed: config file location follows the XDG Base Directory Specification on Linux and it is stored in a more appropriate location on Mac OSX and Windows
 * Changed: do not show mnemonics on Mac OSX since they violate the principles of OS X Human Interface Guidelines
 * Fixed: file dialog position when opened from the export dialog
 * Fixed: application name incorrect on Mac OSX
