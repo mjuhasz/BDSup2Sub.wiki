@@ -11,6 +11,7 @@ Download links:
 [BDSup2Sub v5.1.0 (deb package)](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/bdsup2sub-5.1.deb)
 
 * If you are running Mac OSX use the Application Bundle. In case you want to use the command line interface you also have to download the *.jar file.
+
 [BDSup2Sub v5.1.0 (Application Bundle for OS X)](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub-5.1-app.zip)
 
 
