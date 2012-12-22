@@ -1,3 +1,23 @@
+## Version 5.1.0
+Saturday, December 22, 2012
+
+BDSup2Sub 5.1.0 has been released.
+
+* Added: deb installer package for Ubuntu Linux
+* Added: Application Bundle for Mac OSX
+* Added: keyboard accelerators for some common actions
+* Changed: config file location follows the XDG Base Directory Specification on Linux and it is stored in a more appropriate location on Mac OSX and Windows
+* Changed: do not show mnemonics on Mac OSX since they violate the principles of OS X Human Interface Guidelines
+* Fixed: file dialog position when opened from the export dialog
+* Fixed: application name incorrect on Mac OSX
+* Fixed: Help menu is missing on Mac OSX
+* Fixed: About and Quit menu is present in the Application menu and as a separate item on Mac OSX
+* Fixed: the filename sometimes defaults to "null" in the file load dialog
+* Fixed: non-existing default filename is shown sometimes in the file load dialog
+* Fixed: Forced Flag setting in the Conversion Settings not working
+* Fixed: error message when there is nothing to be exported (all subpictures are excluded or forced only export is active without any forced subpicture in the stream)
+* Fixed: XML/PNG export references image files even if they were excluded
+
 ## Version 5.0.0
 Sunday, November 11, 2012
 
