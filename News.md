@@ -1,3 +1,13 @@
+## Version 5.1.1
+Wednesday, January 09, 2013
+
+BDSup2Sub 5.1.1 has been released. This is a bugfix release that fixes the Convert Resolution feature which got broken in v5.1.0.
+
+* Fixed: Convert Resolution feature
+* Fixed: error when ifo file extension is capitalized (as it is on any DVD)
+* Fixed: double extension removal when exporting in the BDN format
+
+
 ## Version 5.1.0
 Saturday, December 22, 2012
 
