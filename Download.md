@@ -1,16 +1,16 @@
-## Latest binary distribution is 5.1.0
+## Latest binary distribution is 5.1.1
 
 * Platform independent runnable jar file:
 
-[BDSup2Sub v5.1.0 (generic)](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub.jar)
+[BDSup2Sub v5.1.1 (generic)](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub.jar)
 
 * If you are running Ubuntu 12.04 or later use the *.deb installer. You still have access to the command line interface by using the 'bdsup2sub' command. The installer may also work on other Debian based distributions as long as they provide the openjdk-7-jre which is the only dependency of this package.
 
-[BDSup2Sub v5.1.0 (deb package)](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/bdsup2sub-5.1.deb)
+[BDSup2Sub v5.1.0 (deb package)](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/bdsup2sub-5.1.1.deb)
 
 * If you are running Mac OSX use the Application Bundle. In case you want to use the command line interface you also have to download the *.jar file.
 
-[BDSup2Sub v5.1.0 (Application Bundle for OS X)](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub-5.1-app.zip)
+[BDSup2Sub v5.1.0 (Application Bundle for OS X)](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub-5.1.1-app.zip)
 
 
 Source code can be checked out from [GitHub](https://github.com/mjuhasz/BDSup2Sub) or downloaded as a [zip](https://github.com/mjuhasz/BDSup2Sub/zipball/master) or [tar.gz](https://github.com/mjuhasz/BDSup2Sub/tarball/master) archive.
