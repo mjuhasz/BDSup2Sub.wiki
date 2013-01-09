@@ -1,3 +1,8 @@
+##v5.1.1 (09 January 2013)
+* Fixed: Convert Resolution feature
+* Fixed: error when ifo file extension is capitalized (as it is on any DVD)
+* Fixed: double extension removal when exporting in the BDN format
+
 ##v5.1.0 (22 December 2012)
 * Added: deb installer package for Ubuntu Linux
 * Added: Application Bundle for Mac OSX
