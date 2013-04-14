@@ -38,7 +38,7 @@ Note that editing the imported palette and editing the frame palette/alpha value
 
 ## Editing the Frame Palette and Alpha values (DVD input only)
 
-As already mentioned, DVD subtitle formats (SUB/IDX or SUP/IFO) use a 4 color palette and 4 alpha values for each frame. All the values can vary from 0 to 15, where the number means the palette entry from the global 16 color palette for the palette while it defines the absolute transparency for the alpha values: 0 is completely transparent, 15 is completely opaque. As editing the imported DVD palette, editing the frame palette/alpha is only available when the import format is either VobSub to SUP/IFO and it also influences the source image displayed in the upper half of the main screen.    
+As already mentioned, DVD subtitle formats (SUB/IDX or SUP/IFO) use a 4 color palette and 4 alpha values for each frame. All the values can vary from 0 to 15, where the number means the palette entry from the global 16 color palette for the palette while it defines the absolute transparency for the alpha values: 0 is completely transparent, 15 is completely opaque. Editing the frame palette/alpha is only available when the import format is either VobSub or SUP/IFO and it also influences the source image displayed in the upper half of the main screen.    
 Note that apart from changing the palette/alpha values for the current caption, you can also apply the same setting to all subtitles ("Set All"). This is true for restoring the default values (as defined in the original stream): you can either restore only the values for the current caption ("Reset") or for the whole stream ("Reset All").
 
 ## Automatic fixing of invisible subtitles due to zero alpha frame palette (DVD input only)
