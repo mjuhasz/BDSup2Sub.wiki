@@ -19,7 +19,7 @@ Source code can be checked out from [GitHub](https://github.com/mjuhasz/BDSup2Su
 
 [Latest snapshot version for testers](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub-5.2-SNAPSHOT.jar)
 
-[BDSup2Sub v5.0.0](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub-5.1.1.jar)
+[BDSup2Sub v5.1.1](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub-5.1.1.jar)
 
 [BDSup2Sub v5.0.0](http://dl.dropbox.com/u/18208597/BDSup2Sub/downloads/BDSup2Sub-5.0.0.jar)
 
