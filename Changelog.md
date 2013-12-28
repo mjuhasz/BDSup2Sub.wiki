@@ -1,3 +1,7 @@
+##v5.1.2 (28 December 2013)
+* Fixed: --scale <x, y> command line option ignored
+* Fixed: progress bar window remains open under certain conditions
+
 ##v5.1.1 (09 January 2013)
 * Fixed: Convert Resolution feature
 * Fixed: error when ifo file extension is capitalized (as it is on any DVD)
