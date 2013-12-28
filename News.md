@@ -1,3 +1,12 @@
+## Version 5.1.2
+Saturday, December 28, 2013
+
+BDSup2Sub 5.1.2 has been released. This is a bugfix release that fixes a previously ignored command line option and the progress bar window not disappearing after reaching 100%.
+
+* Fixed: --scale <x, y> command line option ignored
+* Fixed: progress bar window remains open under certain conditions
+
+
 ## Version 5.1.1
 Wednesday, January 09, 2013
 
