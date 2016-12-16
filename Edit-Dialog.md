@@ -3,7 +3,7 @@
 This dialog let's you edit the subtitle data of a single frame. Like position, times and forced flag. 
 You can access this dialog via the Edit menu or by left clicking in the preview panel (lower right) of the main window.
 
-![Edit Dialog Layout](http://dl.dropbox.com/u/18208597/BDSup2Sub/Edit%20Dialog.png)
+![Edit Dialog Layout](https://raw.githubusercontent.com/wiki/mjuhasz/BDSup2Sub/images/Edit%20Dialog.png)
 
 * Control Panel    
 The number of current subtitle is displayed on the left. With the buttons on the right you can navigate to the previous/next frame.    
