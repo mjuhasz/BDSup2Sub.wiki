@@ -1,6 +1,6 @@
 The main window is split into five Sections:
 
-![Main Window Layout](http://dl.dropbox.com/u/18208597/BDSup2Sub/Main%20Window%20Layout.png)
+![Main Window Layout](https://raw.githubusercontent.com/wiki/mjuhasz/BDSup2Sub/images/Main%20Window%20Layout.png)
 
 * Control Panel    
 Allows e.g. choosing the current subtitle, setting [alpha/luminance threshold](Color Palettes) for conversion into DVD formats, selection of [output format](Other concepts and features) and [palette mode](Color Palettes) and the [filter](Other Concepts and Features) used for scaling.
